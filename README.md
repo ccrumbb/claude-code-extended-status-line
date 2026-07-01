@@ -42,7 +42,7 @@ command that wires it into your settings for you. It's opt-in and reversible.
 **3. Enable the status line**
 
 ```
-/install-status-line
+/extended-status-line:install-status-line
 ```
 
 This points `statusLine` in your `~/.claude/settings.json` at the bundled script
@@ -78,7 +78,7 @@ Start a new session (or reload the status line) to see it.
 ## Uninstall
 
 Remove the `statusLine` block from `~/.claude/settings.json` (a backup was saved to
-`settings.json.bak` when you ran `/install-status-line`), then optionally:
+`settings.json.bak` when you ran `/extended-status-line:install-status-line`), then optionally:
 
 ```
 /plugin uninstall extended-status-line@claude-code-extended-status-line
