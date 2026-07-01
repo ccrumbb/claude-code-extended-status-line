@@ -1,0 +1,18 @@
+{
+  "name": "extended-status-line",
+  "description": "An extended status line for Claude Code: directory, git branch, dirty count, ahead/behind vs upstream, and active model.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Adam Adamczewski"
+  },
+  "homepage": "https://github.com/ccrumbb/claude-code-extended-status-line",
+  "repository": "https://github.com/ccrumbb/claude-code-extended-status-line",
+  "license": "MIT",
+  "keywords": [
+    "statusline",
+    "status-line",
+    "git",
+    "branch",
+    "productivity"
+  ]
+}

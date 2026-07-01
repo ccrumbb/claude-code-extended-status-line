@@ -1,0 +1,14 @@
+{
+  "name": "claude-code-extended-status-line",
+  "owner": {
+    "name": "Adam Adamczewski"
+  },
+  "plugins": [
+    {
+      "name": "extended-status-line",
+      "source": "./plugins/extended-status-line",
+      "description": "An extended status line for Claude Code: directory, git branch, dirty count, ahead/behind vs upstream, and active model.",
+      "version": "1.0.0"
+    }
+  ]
+}
