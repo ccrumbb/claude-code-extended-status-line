@@ -4,9 +4,7 @@ A small, dependency-light **status line** for [Claude Code](https://code.claude.
 that shows more than the default — your working directory, git branch, uncommitted
 change count, ahead/behind vs upstream, and the active model — all on the bottom bar.
 
-```
-~/Projects/my-app  ⎇ feature/login ✱3 ↑2 ↓1  Opus 4.8
-```
+<img width="821" height="151" alt="image" src="https://github.com/user-attachments/assets/e701bc0b-63a3-4b69-8b46-fba272fcf704" />
 
 | Segment | Example | Meaning |
 |---|---|---|
